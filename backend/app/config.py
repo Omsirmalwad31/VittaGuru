@@ -22,11 +22,11 @@ class Settings:
     DATABASE_URL: str = (
         os.getenv("DATABASE_URL")
         or os.getenv("POSTGRES_URL")
-        or "mysql+pymysql://root:2004@localhost:3306/vittguru"
+        or "mysql+pymysql://root:example@localhost:3306/appdb"
     )
     
     # Server
-    PORT: int = int(os.getenv("PYTHON_PORT", "3002"))
+    PORT: int = int(os.getenv("PYTHON_PORT", "8000"))
     HOST: str = "0.0.0.0"
     DEBUG: bool = os.getenv("DEBUG", "False").lower() == "true"
     NODE_ENV: str = os.getenv("NODE_ENV", "development")

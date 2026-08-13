@@ -16,5 +16,5 @@ COPY backend/ ./
 ENV PYTHONUNBUFFERED=1
 EXPOSE 8000
 
-# Expect a Flask app exposed as `app` in run.py (adjust if different)
-CMD ["gunicorn", "-w", "4", "-b", "0.0.0.0:8000", "run:app"]
+# FastAPI with Uvicorn (production workers)
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "4"]

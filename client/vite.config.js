@@ -14,12 +14,15 @@ export default defineConfig(({ mode }) => {
       port: 5173,
       proxy: {
         '/api': {
-          target: `http://localhost:${serverPort}`,
+          target: 'http://localhost:3000',
           changeOrigin: true,
+          secure: false,
         },
       },
     },
     build: {
+      outDir: 'dist',
+      sourcemap: false,
       chunkSizeWarningLimit: 600,
     },
   }
