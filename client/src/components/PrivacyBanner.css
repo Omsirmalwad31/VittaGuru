@@ -1,0 +1,57 @@
+.privacy-banner {
+  position: fixed;
+  bottom: var(--space-lg);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: var(--z-sticky);
+  width: min(640px, calc(100% - 2rem));
+}
+
+.privacy-banner-inner {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+  padding: var(--space-lg);
+  border-radius: var(--radius-xl);
+  background: rgba(10, 14, 26, 0.96);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  box-shadow: var(--shadow-lg), var(--shadow-glow);
+  backdrop-filter: blur(20px);
+}
+
+.privacy-icon {
+  color: var(--accent-emerald);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.privacy-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.privacy-copy strong {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 0.95rem;
+}
+
+.privacy-copy p {
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.privacy-close {
+  flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+  .privacy-banner-inner {
+    flex-wrap: wrap;
+  }
+
+  .privacy-banner-inner .btn-primary {
+    width: 100%;
+  }
+}

@@ -1,0 +1,40 @@
+.page-guide {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+  padding: var(--space-lg);
+  margin-bottom: var(--space-lg);
+  border-color: rgba(16, 185, 129, 0.2);
+}
+
+.page-guide-icon {
+  color: var(--accent-emerald);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.page-guide strong {
+  display: block;
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+  color: var(--text-primary);
+}
+
+.page-guide p {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+[data-literacy="simple"] .page-guide {
+  padding: var(--space-xl);
+}
+
+[data-literacy="simple"] .page-guide strong {
+  font-size: 1.05rem;
+}
+
+[data-literacy="simple"] .page-guide p {
+  font-size: 0.95rem;
+}

@@ -1,0 +1,135 @@
+.quick-launch {
+  margin: var(--space-2xl) auto;
+  max-width: 720px;
+  text-align: center;
+}
+
+.quick-launch-title {
+  font-size: 1.35rem;
+  margin-bottom: var(--space-xs);
+}
+
+.quick-launch-sub {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-lg);
+}
+
+.quick-launch-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+}
+
+.quick-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-xs);
+  padding: var(--space-xl) var(--space-md);
+  min-height: 140px;
+  border-radius: var(--radius-xl);
+  text-decoration: none;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-glass);
+  transition: all 0.25s ease;
+}
+
+.quick-tile:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.quick-tile-icon {
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--space-xs);
+}
+
+.quick-tile strong {
+  color: var(--text-primary);
+  font-size: 1rem;
+}
+
+.quick-tile span:last-child {
+  font-size: 0.78rem;
+  color: var(--text-tertiary);
+  line-height: 1.4;
+}
+
+.quick-tile-gold .quick-tile-icon {
+  background: rgba(245, 158, 11, 0.15);
+  color: var(--gold);
+}
+
+.quick-tile-gold:hover {
+  border-color: rgba(245, 158, 11, 0.4);
+}
+
+.quick-tile-primary .quick-tile-icon {
+  background: rgba(16, 185, 129, 0.15);
+  color: var(--accent-emerald);
+}
+
+.quick-tile-primary:hover {
+  border-color: var(--border-accent);
+}
+
+.quick-tile-danger .quick-tile-icon {
+  background: rgba(239, 68, 68, 0.12);
+  color: var(--danger);
+}
+
+.quick-tile-danger:hover {
+  border-color: rgba(239, 68, 68, 0.35);
+}
+
+.quick-tile-info .quick-tile-icon {
+  background: rgba(59, 130, 246, 0.12);
+  color: var(--info);
+}
+
+.quick-tile-info:hover {
+  border-color: rgba(59, 130, 246, 0.35);
+}
+
+@media (max-width: 480px) {
+  .quick-launch-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .quick-tile {
+    flex-direction: row;
+    text-align: left;
+    min-height: auto;
+    padding: var(--space-lg);
+    gap: var(--space-md);
+  }
+
+  .quick-tile-icon {
+    margin-bottom: 0;
+    flex-shrink: 0;
+  }
+
+  .quick-tile strong,
+  .quick-tile span:last-child {
+    display: block;
+  }
+}
+
+[data-literacy="simple"] .quick-tile {
+  min-height: 150px;
+  padding: var(--space-xl);
+}
+
+[data-literacy="simple"] .quick-tile strong {
+  font-size: 1.1rem;
+}
+
+[data-literacy="simple"] .quick-tile span:last-child {
+  font-size: 0.88rem;
+}

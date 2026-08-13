@@ -1,0 +1,151 @@
+.example-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-top: var(--space-sm);
+}
+
+.example-label {
+  font-size: 0.78rem;
+  color: var(--text-tertiary);
+  font-weight: 600;
+}
+
+.example-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  background: rgba(245, 158, 11, 0.08);
+  color: var(--warning);
+  font-size: 0.78rem;
+  font-family: var(--font-body);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.example-chip:hover:not(:disabled) {
+  background: rgba(245, 158, 11, 0.15);
+  transform: translateY(-1px);
+}
+
+.example-chip:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.threat-hero {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.threat-hero .hero-panel,
+.threat-panel .threat-input,
+.threat-panel .threat-result {
+  padding: var(--space-2xl);
+}
+
+.hero-panel {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--space-lg);
+}
+
+.hero-panel .eyebrow {
+  display: inline-flex;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.75rem;
+  color: var(--accent-emerald);
+  margin-bottom: 12px;
+}
+
+.threat-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: var(--space-lg);
+}
+
+.threat-input {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.threat-actions {
+  display: flex;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+  margin-top: var(--space-md);
+}
+
+.threat-result {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-md);
+}
+
+.trust-gauge {
+  display: grid;
+  place-items: center;
+}
+
+.trust-score-gauge {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--text-primary);
+  position: relative;
+}
+
+.trust-score-gauge::after {
+  content: '';
+  position: absolute;
+  inset: 14px;
+  border-radius: 50%;
+  background: var(--bg-secondary);
+}
+
+.gauge-label {
+  position: relative;
+  z-index: 1;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.threat-details {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.threat-details h3 {
+  margin-bottom: 0.5rem;
+}
+
+.result-empty {
+  min-height: 340px;
+  display: grid;
+  place-items: center;
+  gap: var(--space-md);
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 900px) {
+  .threat-grid {
+    grid-template-columns: 1fr;
+  }
+}

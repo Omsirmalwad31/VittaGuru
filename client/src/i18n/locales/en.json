@@ -1,0 +1,381 @@
+{
+  "app": {
+    "name": "VittGuru",
+    "tagline": "AI Financial Agents for Every Indian",
+    "subtitle": "Making every Indian financially invincible, one agent at a time"
+  },
+  "nav": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "chat": "Chat",
+    "threat": "Threat Detector",
+    "learn": "Learn",
+    "profile": "Profile",
+    "accessibility": "Accessibility",
+    "language": "Language",
+    "home_short": "Home",
+    "dashboard_short": "Hub",
+    "chat_short": "Ask",
+    "threat_short": "Scan",
+    "learn_short": "Learn",
+    "mobile_label": "Main menu"
+  },
+  "landing": {
+    "hero_title": "Your Personal",
+    "hero_highlight": "AI Financial Team",
+    "hero_desc": "Simple money help in your language — for students, workers, farmers, and everyone in between. No jargon. No bank login needed.",
+    "hero_visual_label": "Calm, clear money guidance",
+    "hero_visual_title": "AI agents that understand you and explain money in words you actually use.",
+    "cta_primary": "Start — It's Free",
+    "cta_secondary": "See How It Works",
+    "agents_title": "Meet Your AI Financial Team",
+    "agents_subtitle": "Six friendly experts — each with one clear job to help you",
+    "personas_title": "Made for Every Indian",
+    "personas_subtitle": "Students, salaried employees, gig workers, farmers, and more — pick who you are and we adapt",
+    "mirror_badge": "Your money personality",
+    "mirror_title": "The Financial Mirror",
+    "mirror_explain": "In 5 minutes, answer 5 easy questions — no numbers, no forms. You get a simple card that explains how you handle money and what to focus on first.",
+    "mirror_example_label": "Financial Mirror — Rajesh (Example)",
+    "mirror_example_text": "You're resourceful, Rajesh — you've built income streams most people can't imagine. Your real vulnerability isn't your skills — it's the gap between your income peaks and the loan apps that prey on your valleys. VittGuru will help you build a ₹5,000 emergency buffer first, before anything else.",
+    "mirror_cta": "Get My Financial Mirror",
+    "cta_final_title": "Ready to feel confident about money?",
+    "cta_final_desc": "Start in 5 minutes. Works on any phone. Hindi, English, and Marathi supported.",
+    "features": [
+      "Personal money profile in 5 minutes",
+      "Scam check in 10 seconds",
+      "Lessons in your language",
+      "Voice — speak instead of type",
+      "Big text & simple words mode",
+      "Free — no hidden charges"
+    ]
+  },
+  "agents": {
+    "coordinator": {
+      "name": "Coordinator",
+      "role": "Your financial team lead",
+      "desc": "Orchestrates all agents, classifies your intent, and maintains memory across sessions"
+    },
+    "profiler": {
+      "name": "Context Profiler",
+      "role": "Knows your financial personality",
+      "desc": "Builds your Financial Personality Profile through empathetic, conversational onboarding"
+    },
+    "educator": {
+      "name": "Financial Educator",
+      "role": "Your personal teacher",
+      "desc": "Delivers adaptive micro-lessons in your language, literacy level, and learning style"
+    },
+    "advisor": {
+      "name": "Decision Advisor",
+      "role": "Analyses your decisions",
+      "desc": "Simulates best, realistic, and worst case scenarios for every financial decision"
+    },
+    "threat": {
+      "name": "Threat Detector",
+      "role": "Your financial shield",
+      "desc": "Scans financial offers and messages for predatory patterns and assigns a Trust Score"
+    },
+    "nudge": {
+      "name": "Nudge Agent",
+      "role": "Your financial coach",
+      "desc": "Sends proactive, contextually timed behavioural nudges based on your financial rhythms"
+    }
+  },
+  "personas": {
+    "priya": {
+      "name": "Priya",
+      "role": "Salaried Professional",
+      "desc": "ULIP vs mutual fund clarity, fee transparency, and long-term wealth planning"
+    },
+    "rajesh": {
+      "name": "Rajesh",
+      "role": "Gig Worker",
+      "desc": "Emergency buffer building, predatory loan protection, and income smoothing"
+    },
+    "kisan": {
+      "name": "Kisan",
+      "role": "Rural Farmer",
+      "desc": "Regional language voice I/O, icon-based navigation, and crop insurance guidance"
+    },
+    "divya": {
+      "name": "Divya",
+      "role": "Visually Impaired",
+      "desc": "Voice-first interaction, ARIA compliance, and structured verbal descriptions"
+    },
+    "student": {
+      "name": "Aarav",
+      "role": "Student",
+      "desc": "First savings, budgeting basics, and scam awareness for young learners"
+    },
+    "employee": {
+      "name": "Priya",
+      "role": "Salaried Employee",
+      "desc": "Salary planning, tax saving, insurance, and long-term wealth building"
+    },
+    "gig_worker": {
+      "name": "Rajesh",
+      "role": "Gig Worker",
+      "desc": "Irregular income, emergency buffer, and predatory loan protection"
+    },
+    "farmer": {
+      "name": "Kisan",
+      "role": "Farmer",
+      "desc": "Crop insurance, government schemes, and safe borrowing in simple words"
+    },
+    "visually_impaired": {
+      "name": "Divya",
+      "role": "Visually Impaired",
+      "desc": "Voice-first chat, read-aloud lessons, and full screen reader support"
+    },
+    "disabled": {
+      "name": "Ravi",
+      "role": "Person with Disability",
+      "desc": "Large text, voice control, simple language, and easy navigation"
+    },
+    "beginner": {
+      "name": "Sunita",
+      "role": "New to Finance",
+      "desc": "Zero jargon, picture-friendly guidance, and step-by-step money basics"
+    },
+    "supervised": {
+      "name": "Ananya",
+      "role": "Under Supervision",
+      "desc": "Safe learning mode with guardian-friendly tips and age-appropriate guidance"
+    }
+  },
+  "accessibility": {
+    "title": "Accessibility Settings",
+    "subtitle": "Make VittGuru work the way you need — for every ability, language, and literacy level.",
+    "text_size": "Text Size",
+    "size_normal": "Normal",
+    "size_large": "Large",
+    "size_xlarge": "Extra Large",
+    "font_changed": "Text size set to {{size}}",
+    "reading": "Reading & Language",
+    "simple_language": "Simple Language Mode",
+    "simple_language_desc": "Short sentences, no jargon — ideal if you are new to finance or prefer plain words",
+    "vision": "Vision",
+    "high_contrast": "High Contrast",
+    "high_contrast_desc": "Stronger colours and borders for low vision users",
+    "voice": "Voice & Audio",
+    "voice_readout": "Read Aloud",
+    "voice_readout_desc": "Agent replies are spoken aloud — great for visually impaired users and farmers on the go",
+    "motion": "Motion",
+    "reduced_motion": "Reduce Animations",
+    "reduced_motion_desc": "Less movement for users sensitive to motion or using low-end devices",
+    "guardian": "Supervision",
+    "guardian_mode": "Guardian / Supervised Mode",
+    "guardian_mode_desc": "Simpler, safer content for students and users learning with family guidance",
+    "guardian_notice": "Guardian mode is on. VittGuru will use simpler language and encourage discussing big decisions with a trusted adult.",
+    "footer": "VittGuru follows WCAG 2.1 guidelines. Works with screen readers, keyboard navigation, and voice input in English, Hindi, and Marathi."
+  },
+  "onboarding": {
+    "title": "Let's Understand Your Financial Personality",
+    "subtitle": "Answer 5 simple questions — no numbers, no jargon. Just be yourself.",
+    "name_label": "What should we call you?",
+    "name_placeholder": "Enter your name...",
+    "begin": "Let's Begin",
+    "persona_title": "Which best describes you?",
+    "persona_subtitle": "Pick the option closest to you — we'll personalise everything for your needs.",
+    "question_progress": "Question {{current}} of {{total}}",
+    "q1": "When you receive money unexpectedly (a gift, bonus, or refund), what's your very first instinct?",
+    "q1_a": "Save it immediately — I don't trust surprises",
+    "q1_b": "Spend a little, save the rest — balance is key",
+    "q1_c": "Think about what I owe — bills first",
+    "q1_d": "Celebrate! Life is short",
+    "q2": "If a friend asks to borrow ₹5,000, what goes through your mind first?",
+    "q2_a": "Can I afford this without stress?",
+    "q2_b": "Will they pay me back on time?",
+    "q2_c": "I can't say no — relationships matter more",
+    "q2_d": "I'd rather help them find a better solution",
+    "q3": "What keeps you up at night about money?",
+    "q3_a": "Not having enough saved for emergencies",
+    "q3_b": "Being tricked by hidden fees or bad deals",
+    "q3_c": "Not understanding financial products properly",
+    "q3_d": "Irregular income — not knowing what's coming next",
+    "q4": "How do you prefer to learn something new?",
+    "q4_a": "Tell me a story — I remember narratives best",
+    "q4_b": "Show me the numbers — I trust data",
+    "q4_c": "Just tell me what to do — step by step",
+    "q4_d": "Let me hear it — I learn by listening",
+    "q5": "Imagine you have ₹10,000 extra this month. What feels most right?",
+    "q5_a": "Put it all in a fixed deposit — safety first",
+    "q5_b": "Invest in something that could grow — calculated risk",
+    "q5_c": "Pay off any pending dues first",
+    "q5_d": "Split it — some for fun, some for saving",
+    "generating": "Creating your Financial Mirror...",
+    "mirror_title": "Your Financial Mirror",
+    "continue": "Continue to Dashboard"
+  },
+  "chat": {
+    "placeholder": "Ask VittGuru anything about your finances...",
+    "placeholder_simple": "Type your question in simple words...",
+    "send": "Send",
+    "voice": "Voice Input",
+    "voice_listening": "Listening... speak now",
+    "voice_unsupported": "Voice input is not supported in this browser",
+    "read_aloud": "Read aloud",
+    "upload": "Upload Screenshot",
+    "thinking": "Thinking...",
+    "welcome": "Hello! I'm your VittGuru Coordinator. How can I help you with your finances today?",
+    "error_friendly": "I couldn't reach the server right now. Don't worry — your message is safe. Please check your connection and try again.",
+    "error_retry": "Try again"
+  },
+  "threat": {
+    "title": "Threat Detector",
+    "subtitle": "Scan any financial offer, message, or screenshot for predatory patterns",
+    "paste_label": "Paste the suspicious text or message",
+    "paste_placeholder": "Paste any suspicious financial message, loan offer, or investment scheme here...",
+    "upload_label": "Or upload a screenshot",
+    "upload_hint": "Drag and drop or click to upload",
+    "analyze": "Analyze for Threats",
+    "analyzing": "Scanning for threats...",
+    "trust_score": "Trust Score",
+    "verdict": "Verdict",
+    "red_flags": "Red Flags Identified",
+    "explanation": "Plain-Language Explanation",
+    "safe": "Safe",
+    "suspicious": "Suspicious",
+    "dangerous": "Dangerous",
+    "try_example": "Try an example",
+    "example_loan": "Loan app scam",
+    "example_phishing": "Bank phishing",
+    "empty_hint": "Paste suspicious text or tap an example below to see how Trust Score works."
+  },
+  "education": {
+    "title": "Financial Education",
+    "subtitle": "Learn at your pace, in your style, in your language",
+    "modules": {
+      "budgeting": "Smart Budgeting",
+      "emergency": "Emergency Fund",
+      "insurance": "Insurance Basics",
+      "loans": "Loan Awareness",
+      "investing": "Investment 101"
+    },
+    "start_lesson": "Start Lesson",
+    "continue_lesson": "Continue",
+    "completed": "Completed"
+  },
+  "dashboard": {
+    "welcome": "Welcome back",
+    "mirror_label": "Your Financial Mirror",
+    "quick_actions": "Quick Actions",
+    "for_you": "Made for you",
+    "recent": "Recent Interactions",
+    "chat_action": "Chat with VittGuru",
+    "scan_action": "Scan a Threat",
+    "learn_action": "Learn Something New",
+    "profile_action": "Update Profile",
+    "persona_welcome": "Your personalised hub as a {{role}}",
+    "stats_messages": "Messages",
+    "stats_insight": "Last Insight",
+    "stats_mirror": "Mirror Status",
+    "mirror_ready": "Personalised Mirror ready",
+    "mirror_pending": "Complete onboarding to activate your Financial Mirror.",
+    "no_chat": "No chat yet — tap a quick action below to start.",
+    "recent_title": "Your recent interactions",
+    "recent_desc": "See what VittGuru has been helping you with recently.",
+    "recent_empty": "No messages yet. Start a chat or scan a threat to build your activity log."
+  },
+  "quick": {
+    "budget_basics": "Learn budgeting",
+    "avoid_scams": "Avoid scams",
+    "first_savings": "Start saving ₹500",
+    "tax_saving": "Tax saving tips",
+    "insurance": "Insurance basics",
+    "investment_basics": "Investing 101",
+    "emergency_fund": "Emergency fund",
+    "loan_scam_check": "Check loan scam",
+    "income_smoothing": "Manage irregular income",
+    "crop_insurance": "Crop insurance",
+    "govt_schemes": "Government schemes",
+    "loan_awareness": "Safe borrowing",
+    "voice_chat": "Voice help",
+    "scam_check": "Check a scam",
+    "listen_lesson": "Listen to a lesson",
+    "easy_chat": "Simple money chat",
+    "large_text_help": "Easy words help",
+    "guardian_support": "Family learning",
+    "what_is_saving": "What is saving?",
+    "is_this_safe": "Is this safe?",
+    "talk_to_guru": "Talk to Guru",
+    "safe_learning": "Safe learning",
+    "ask_guardian": "Ask guardian"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try Again",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "close": "Close",
+    "disclaimer": "VittGuru provides financial education, not regulated financial advice. Please consult a qualified professional for major financial decisions."
+  },
+  "trust": {
+    "strip_label": "Why you can trust VittGuru",
+    "pills": {
+      "private": "Data stays on your device",
+      "no_otp": "Never asks for OTP or PIN",
+      "education": "Education only, not advice",
+      "free": "Free to use, no hidden fees"
+    },
+    "privacy_title": "Your privacy matters",
+    "privacy_body": "VittGuru stores your profile and chats locally on this device. We never ask for bank passwords, OTP, or Aadhaar. You stay in control.",
+    "privacy_accept": "Got it, thanks",
+    "note_short": "Safe & private — we never ask for OTP, PIN, or passwords.",
+    "threat_note": "Analysis runs on your message text only. Nothing is shared with third parties. Always verify lenders on rbi.org.in.",
+    "chat_note": "VittGuru gives financial education, not regulated advice. For big decisions, talk to a qualified professional.",
+    "onboarding_note": "No bank details needed. Just 5 simple questions about how you feel about money — takes 5 minutes.",
+    "section_title": "Built on trust",
+    "section_subtitle": "Every Indian deserves financial guidance they can rely on — safely, privately, and without pressure.",
+    "cards": {
+      "transparent": {
+        "title": "Transparent AI",
+        "desc": "You always see which agent is helping you. Threat scores explain every red flag in plain language."
+      },
+      "secure": {
+        "title": "Your data, your device",
+        "desc": "Profile and chat history stay in your browser. No account required. No selling your data."
+      },
+      "honest": {
+        "title": "Honest guidance",
+        "desc": "We teach and explain — we never push products, collect OTPs, or guarantee returns."
+      },
+      "verified": {
+        "title": "Scam-aware by design",
+        "desc": "Threat Detector scans 20+ known predatory patterns used against Indians — loan apps, phishing, Ponzi schemes."
+      }
+    },
+    "never_ask": "VittGuru will NEVER ask for:",
+    "never_items": ["OTP or PIN", "Bank password", "Aadhaar or PAN", "UPI PIN", "Credit card CVV"]
+  },
+  "help": {
+    "title": "How can we help?",
+    "fab_label": "Get help",
+    "chat_desc": "Ask anything in simple words",
+    "threat_desc": "Check if a message is a scam",
+    "learn_desc": "Short lessons at your pace",
+    "a11y_desc": "Text size, voice, simple language"
+  },
+  "ux": {
+    "quick_launch_title": "What do you want to do?",
+    "quick_launch_sub": "Tap a big button — no typing needed to get started",
+    "tiles": {
+      "start": { "title": "Start Free", "desc": "5-minute setup, no bank details" },
+      "chat": { "title": "Ask Guru", "desc": "Type or speak your question" },
+      "scan": { "title": "Check Scam", "desc": "Paste a suspicious message" },
+      "learn": { "title": "Learn", "desc": "Short lessons, your pace" }
+    },
+    "guides": {
+      "chat": { "title": "Ask in simple words", "desc": "Type or tap the mic to speak. We explain money without hard words." },
+      "threat": { "title": "Paste any suspicious message", "desc": "Loan offers, bank SMS, investment schemes — tap an example to try." },
+      "learn": { "title": "Pick one lesson", "desc": "Each lesson is 5–7 minutes. Tap Start, then ask the AI Educator if you have questions." },
+      "dashboard": { "title": "Your home base", "desc": "Tap the big buttons below for quick help matched to who you are." },
+      "onboarding": { "title": "Just 5 easy questions", "desc": "No maths. No bank login. Pick the answer that feels most like you." }
+    },
+    "voice_hint": "Tap mic to speak",
+    "speak_instead": "Speak instead of typing"
+  }
+}

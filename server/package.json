@@ -1,0 +1,24 @@
+{
+  "name": "vittguru-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "20.14.0"
+  },
+  "scripts": {
+    "start": "cross-env NODE_ENV=production node src/index.js",
+    "dev": "nodemon src/index.js",
+    "db:init": "node --input-type=module -e \"import { initializeDatabase } from './src/services/database.js'; await initializeDatabase();\""
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.3.1",
+    "express": "^4.22.2",
+    "mysql2": "^3.22.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
