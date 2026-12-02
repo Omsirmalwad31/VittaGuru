@@ -9,10 +9,7 @@
 [![Node.js](https://img.shields.io/badge/Node.js-20-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](server/package.json)
 [![FastAPI](https://img.shields.io/badge/FastAPI-Python-009688?style=for-the-badge&logo=fastapi&logoColor=white)](backend/app/main.py)
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" src="./client/public/icons.svg">
-  <img src="./assets/vittguru-banner.svg" alt="Animated VittGuru feature overview" width="920">
-</picture>
+<img src="./assets/vittguru-banner.svg" alt="VittGuru feature overview" width="920">
 
 <br>
 
