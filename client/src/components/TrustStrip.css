@@ -15,8 +15,8 @@
   gap: 6px;
   padding: 8px 14px;
   border-radius: var(--radius-full);
-  background: rgba(16, 185, 129, 0.08);
-  border: 1px solid rgba(16, 185, 129, 0.22);
+  background: #edf5ef;
+  border: 1px solid var(--border-accent);
   color: var(--text-secondary);
   font-size: 0.78rem;
   font-weight: 600;

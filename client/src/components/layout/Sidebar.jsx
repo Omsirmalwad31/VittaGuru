@@ -1,7 +1,7 @@
 import { Link, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import {
-  Home, MessageCircle, Shield, BookOpen, LayoutDashboard, Sparkles,
+  Home, MessageCircle, Shield, BookOpen, LayoutDashboard, Sparkles, Calculator, Landmark, WalletCards,
 } from 'lucide-react';
 import { useUserStore } from '../../store/store';
 import './Sidebar.css';
@@ -19,6 +19,9 @@ export default function Sidebar() {
     { path: '/chat', icon: MessageCircle, label: t('nav.chat') },
     { path: '/threat', icon: Shield, label: t('nav.threat') },
     { path: '/learn', icon: BookOpen, label: t('nav.learn') },
+    { path: '/tools', icon: Calculator, label: t('nav.tools') },
+    { path: '/schemes', icon: Landmark, label: t('nav.schemes') },
+    { path: '/expenses', icon: WalletCards, label: t('nav.expenses') },
   ];
 
   return (

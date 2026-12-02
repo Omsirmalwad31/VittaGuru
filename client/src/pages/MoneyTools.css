@@ -1,0 +1,53 @@
+.money-tools-page { min-height: 100vh; padding-bottom: 48px; }
+.tools-header { display:flex; align-items:center; justify-content:space-between; margin-top:24px; }
+.tools-header svg { color: var(--gold); }
+.tools-header h1 { margin:4px 0 6px; }
+.tools-tabs { display:flex; gap:8px; margin:20px 0 12px; overflow-x:auto; }
+.tools-tabs button { display:flex; align-items:center; gap:8px; border:1px solid var(--border-default); background:var(--bg-card); color:var(--text-secondary); padding:12px 16px; border-radius:var(--radius-full); white-space:nowrap; cursor:pointer; }
+.tools-tabs button.active { color:var(--bg-primary); background:var(--accent-gradient); border-color:transparent; font-weight:700; }
+.tool-panel { padding:24px; }
+.tool-inputs { display:grid; grid-template-columns:1fr; gap:16px; max-width:520px; }
+.tool-inputs.three-columns { grid-template-columns:repeat(3,1fr); max-width:none; }
+.tool-inputs.two-columns { grid-template-columns:repeat(2,1fr); max-width:none; }
+.tool-inputs label { color:var(--text-secondary); font-weight:600; display:flex; flex-direction:column; gap:8px; }
+.tool-inputs input { width:100%; border:1px solid var(--border-default); background:var(--bg-primary); color:var(--text-primary); border-radius:10px; padding:12px 14px; }
+.allocation-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:24px; }
+.allocation-grid article, .emi-result, .goal-result { border:1px solid var(--border-default); background:var(--bg-glass); border-radius:14px; padding:18px; }
+.allocation-grid article span { color:var(--text-secondary); }
+.allocation-grid article strong { display:block; color:var(--accent-teal); font-size:1.55rem; margin:6px 0; }
+.allocation-grid article p { font-size:.86rem; }
+.emi-result { margin-top:20px; display:grid; grid-template-columns:44px 1fr 1fr; align-items:center; gap:16px; }
+.emi-result svg { color:var(--gold); }
+.emi-result span, .goal-result span { display:block; color:var(--text-secondary); }
+.emi-result strong, .goal-result strong { font-size:1.35rem; }
+.emi-result p { grid-column:1/-1; font-size:.78rem; }
+.goal-result { margin-top:20px; display:flex; align-items:center; justify-content:space-between; }
+.saved-goal { display:flex; justify-content:space-between; align-items:center; margin-top:12px; border:1px solid var(--border-accent); border-radius:12px; padding:14px; }
+.saved-goal div { display:flex; flex-direction:column; }
+.saved-goal span { color:var(--text-secondary); font-size:.85rem; }
+.icon-button { border:0; background:transparent; color:var(--danger); cursor:pointer; padding:8px; }
+@media (max-width: 760px) {
+  .money-tools-page .container {
+    padding-inline: 16px;
+  }
+  .tools-header {
+    margin-top: 12px;
+    padding: 24px 20px;
+  }
+  .tools-header h1 {
+    font-size: 1.8rem;
+  }
+  .tools-header p {
+    font-size: 0.88rem;
+  }
+  .tools-tabs {
+    margin: 14px 0 10px;
+  }
+  .tool-panel {
+    padding: 20px 16px;
+  }
+  .tool-inputs.three-columns, .tool-inputs.two-columns, .allocation-grid { grid-template-columns:1fr; }
+  .emi-result { grid-template-columns:36px 1fr; }
+  .emi-result p { grid-column:1/-1; }
+  .goal-result { align-items:flex-start; gap:16px; flex-direction:column; }
+}

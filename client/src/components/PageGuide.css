@@ -4,7 +4,7 @@
   gap: var(--space-md);
   padding: var(--space-lg);
   margin-bottom: var(--space-lg);
-  border-color: rgba(16, 185, 129, 0.2);
+  border-color: var(--border-accent);
 }
 
 .page-guide-icon {

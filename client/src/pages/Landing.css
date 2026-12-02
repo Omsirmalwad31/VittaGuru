@@ -8,6 +8,7 @@
   align-items: center;
   padding: var(--space-3xl) 0;
   overflow: hidden;
+  background: linear-gradient(180deg, #fbfcfa 0%, #f2f6f1 100%);
 }
 
 .hero-visual-card {
@@ -19,8 +20,8 @@
   margin: 0 auto var(--space-2xl);
   max-width: 900px;
   border-radius: var(--radius-xl);
-  background: linear-gradient(135deg, rgba(16, 185, 129, 0.12), rgba(6, 182, 212, 0.08));
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #ffffff;
+  border: 1px solid var(--border-subtle);
   box-shadow: var(--shadow-lg);
   backdrop-filter: blur(16px);
 }
@@ -49,8 +50,8 @@
   height: 280px;
   border-radius: var(--radius-lg);
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  background: radial-gradient(circle at top, rgba(16, 185, 129, 0.2), rgba(10, 14, 26, 0.8));
+  border: 1px solid var(--border-subtle);
+  background: #edf4ef;
 }
 
 .three-scene-loading {
@@ -65,7 +66,7 @@
   right: -100px;
   width: 700px;
   height: 700px;
-  background: radial-gradient(circle, rgba(16, 185, 129, 0.12), transparent 70%);
+  background: radial-gradient(circle, rgba(36, 123, 88, 0.08), transparent 70%);
   pointer-events: none;
 }
 
@@ -75,7 +76,7 @@
   left: -200px;
   width: 800px;
   height: 800px;
-  background: radial-gradient(circle, rgba(6, 182, 212, 0.08), transparent 70%);
+  background: radial-gradient(circle, rgba(183, 121, 31, 0.06), transparent 70%);
   pointer-events: none;
 }
 

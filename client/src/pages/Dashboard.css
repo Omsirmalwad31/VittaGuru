@@ -100,7 +100,7 @@
 .big-action-card:hover {
   border-color: var(--accent-emerald);
   transform: translateY(-2px);
-  box-shadow: var(--shadow-glow);
+  box-shadow: var(--shadow-md);
 }
 
 @media (max-width: 900px) {
@@ -212,7 +212,7 @@
 
 .action-card:hover {
   border-color: var(--accent-emerald);
-  background: rgba(16, 185, 129, 0.06);
+  background: #f4f8f4;
   transform: translateY(-2px);
   box-shadow: var(--shadow-glow);
 }

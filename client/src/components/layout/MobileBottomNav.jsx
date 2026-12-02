@@ -1,6 +1,6 @@
 import { Link, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { Home, MessageCircle, Shield, BookOpen, LayoutDashboard } from 'lucide-react';
+import { Home, MessageCircle, Shield, LayoutDashboard, WalletCards } from 'lucide-react';
 import { useUserStore } from '../../store/store';
 import './MobileBottomNav.css';
 
@@ -14,7 +14,7 @@ export default function MobileBottomNav() {
     ...(hasCompletedOnboarding ? [{ path: '/dashboard', icon: LayoutDashboard, label: t('nav.dashboard_short') }] : []),
     { path: '/chat', icon: MessageCircle, label: t('nav.chat_short') },
     { path: '/threat', icon: Shield, label: t('nav.threat_short') },
-    { path: '/learn', icon: BookOpen, label: t('nav.learn_short') },
+    { path: '/expenses', icon: WalletCards, label: t('nav.expenses_short') },
   ];
 
   return (

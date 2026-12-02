@@ -1,13 +1,13 @@
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { Rocket, MessageCircle, Shield, BookOpen } from 'lucide-react';
+import { Rocket, MessageCircle, Shield, Calculator } from 'lucide-react';
 import './QuickLaunchHub.css';
 
 const tiles = [
   { key: 'start', path: '/onboarding', icon: Rocket, variant: 'gold' },
   { key: 'chat', path: '/chat', icon: MessageCircle, variant: 'primary' },
   { key: 'scan', path: '/threat', icon: Shield, variant: 'danger' },
-  { key: 'learn', path: '/learn', icon: BookOpen, variant: 'info' },
+  { key: 'tools', path: '/tools', icon: Calculator, variant: 'info' },
 ];
 
 export default function QuickLaunchHub() {

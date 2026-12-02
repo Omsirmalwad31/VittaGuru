@@ -6,7 +6,7 @@ import { resolve } from 'path'
 // https://vite.dev/config/
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, resolve(__dirname, '..'), '')
-  const serverPort = env.PORT || '3001'
+  const apiTarget = env.VITE_PROXY_TARGET || 'http://localhost:3001'
 
   return {
     plugins: [react(), tailwindcss()],
@@ -14,7 +14,7 @@ export default defineConfig(({ mode }) => {
       port: 5173,
       proxy: {
         '/api': {
-          target: 'http://localhost:3000',
+          target: apiTarget,
           changeOrigin: true,
           secure: false,
         },

@@ -1,0 +1,67 @@
+.expense-page { min-height:100vh; padding-bottom:48px; }
+.expense-header { display:flex; justify-content:space-between; align-items:center; margin:24px 0 16px; }
+.expense-header h1 { margin:5px 0; }
+.expense-header svg { color:var(--accent-teal); }
+.month-control { display:flex; align-items:center; gap:8px; }
+.month-control input { border:1px solid var(--border-default); background:var(--bg-card); color:var(--text-primary); border-radius:10px; padding:9px 12px; }
+.score-grid { display:grid; grid-template-columns:240px 1fr; gap:16px; margin-bottom:16px; }
+.score-card { display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:220px; }
+.score-ring { width:150px; height:150px; border-radius:50%; display:grid; place-items:center; background:conic-gradient(var(--accent-teal) var(--score), var(--bg-tertiary) 0); position:relative; }
+.score-ring::before { content:''; position:absolute; width:122px; height:122px; border-radius:50%; background:var(--bg-secondary); }
+.score-ring strong, .score-ring span { position:relative; z-index:1; }
+.score-ring strong { font-size:2.3rem; line-height:1; }
+.score-ring span { color:var(--text-secondary); }
+.score-summary { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+.summary-card { padding:20px; }
+.summary-card span { color:var(--text-secondary); }
+.summary-card strong { display:block; font-size:1.55rem; margin-top:5px; }
+.actions-card { grid-column:1/-1; padding:16px 20px; }
+.actions-card ul { margin:7px 0 0; padding-left:20px; color:var(--text-secondary); }
+.expense-layout { display:grid; grid-template-columns:330px 1fr; gap:16px; }
+.transaction-form { padding:20px; height:max-content; }
+.transaction-form h2, .transaction-list h2 { font-size:1.15rem; }
+.transaction-form form { display:grid; gap:10px; margin-top:14px; }
+.transaction-form input, .transaction-form select { width:100%; border:1px solid var(--border-default); background:var(--bg-primary); color:var(--text-primary); border-radius:9px; padding:11px 12px; }
+.transaction-form .segmented { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+.segmented button { border:1px solid var(--border-default); background:var(--bg-glass); color:var(--text-secondary); border-radius:9px; padding:9px; cursor:pointer; }
+.segmented button.active { color:var(--bg-primary); background:var(--accent-gradient); border-color:transparent; font-weight:700; }
+.transaction-list { padding:20px; }
+.category-breakdown { display:grid; gap:8px; margin:14px 0 18px; }
+.category-row { display:grid; grid-template-columns:100px 1fr 80px; align-items:center; gap:8px; color:var(--text-secondary); font-size:.86rem; }
+.category-bar { height:8px; background:var(--bg-tertiary); border-radius:99px; overflow:hidden; }
+.category-bar div { height:100%; background:var(--accent-gradient); }
+.transaction-row { display:grid; grid-template-columns:1fr auto auto; gap:12px; align-items:center; border-top:1px solid var(--border-subtle); padding:12px 0; }
+.transaction-row div { display:flex; flex-direction:column; }
+.transaction-row small { color:var(--text-secondary); }
+.transaction-row strong.income { color:var(--accent-teal); }
+.transaction-row strong.expense { color:var(--danger); }
+.delete-button { border:0; background:transparent; color:var(--text-tertiary); cursor:pointer; padding:6px; }
+.empty-expenses { text-align:center; padding:24px; color:var(--text-secondary); }
+.privacy-note { margin-top:12px; font-size:.78rem; color:var(--text-tertiary); }
+@media (max-width:900px) {
+  .score-grid { grid-template-columns:1fr; }
+  .expense-layout { grid-template-columns:1fr; }
+}
+@media (max-width:600px) {
+  .expense-page .container {
+    padding-inline: 16px;
+  }
+  .expense-header {
+    align-items:flex-start;
+    flex-direction:column;
+    gap:12px;
+    margin-top: 12px;
+  }
+  .expense-header h1 {
+    font-size: 1.85rem;
+  }
+  .score-grid {
+    grid-template-columns: 1fr;
+  }
+  .score-card {
+    min-height: 190px;
+  }
+  .score-summary { grid-template-columns:1fr; }
+  .category-row { grid-template-columns:85px 1fr 70px; }
+  .transaction-row { grid-template-columns:1fr auto auto; }
+}

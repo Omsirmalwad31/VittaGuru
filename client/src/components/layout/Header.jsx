@@ -5,7 +5,7 @@ import { useThemeStore, useUserStore } from '../../store/store';
 import api from '../../lib/api';
 import {
   Home, MessageCircle, Shield, BookOpen, LayoutDashboard,
-  Globe, Eye, Menu, X, Sun, Volume2, VolumeX, Accessibility
+  Globe, Eye, Menu, X, Sun, Volume2, VolumeX, Accessibility, Calculator, Landmark, WalletCards, ChevronDown
 } from 'lucide-react';
 import './Header.css';
 
@@ -20,6 +20,7 @@ export default function Header() {
   const location = useLocation();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [langDropdownOpen, setLangDropdownOpen] = useState(false);
+  const [moreMenuOpen, setMoreMenuOpen] = useState(false);
   const { highContrast, toggleHighContrast, voiceEnabled, toggleVoice, setLanguage, toggleAccessibilityPanel } = useThemeStore();
   const { hasCompletedOnboarding } = useUserStore();
   const [apiStatus, setApiStatus] = useState('checking');
@@ -38,7 +39,13 @@ export default function Header() {
     { path: '/chat', icon: MessageCircle, label: t('nav.chat') },
     { path: '/threat', icon: Shield, label: t('nav.threat') },
     { path: '/learn', icon: BookOpen, label: t('nav.learn') },
+    { path: '/tools', icon: Calculator, label: t('nav.tools') },
+    { path: '/schemes', icon: Landmark, label: t('nav.schemes') },
+    { path: '/expenses', icon: WalletCards, label: t('nav.expenses') },
   ];
+  const primaryNavPaths = ['/', '/chat', '/threat', '/learn'];
+  const primaryNavItems = navItems.filter((item) => primaryNavPaths.includes(item.path));
+  const moreNavItems = navItems.filter((item) => !primaryNavPaths.includes(item.path));
 
   const currentLang = languages.find(l => l.code === i18n.language) || languages[0];
 
@@ -47,6 +54,10 @@ export default function Header() {
     setLanguage(code);
     setLangDropdownOpen(false);
   };
+
+  useEffect(() => {
+    setMoreMenuOpen(false);
+  }, [location.pathname]);
 
   return (
     <header className="header" role="banner">
@@ -68,7 +79,7 @@ export default function Header() {
 
         {/* Desktop Nav */}
         <nav className="header-nav desktop-only" role="navigation" aria-label="Main navigation">
-          {navItems.map(({ path, icon: Icon, label }) => (
+          {primaryNavItems.map(({ path, icon: Icon, label }) => (
             <Link
               key={path}
               to={path}
@@ -79,6 +90,35 @@ export default function Header() {
               <span>{label}</span>
             </Link>
           ))}
+          {moreNavItems.length > 0 && (
+            <div className="more-nav">
+              <button
+                type="button"
+                className={`nav-link nav-link-button ${moreNavItems.some((item) => item.path === location.pathname) ? 'active' : ''}`}
+                onClick={() => setMoreMenuOpen((open) => !open)}
+                aria-expanded={moreMenuOpen}
+                aria-haspopup="menu"
+              >
+                <span>More</span>
+                <ChevronDown size={14} />
+              </button>
+              {moreMenuOpen && (
+                <div className="more-nav-dropdown" role="menu">
+                  {moreNavItems.map(({ path, icon: Icon, label }) => (
+                    <Link
+                      key={path}
+                      to={path}
+                      className={`more-nav-link ${location.pathname === path ? 'active' : ''}`}
+                      role="menuitem"
+                    >
+                      <Icon size={17} />
+                      <span>{label}</span>
+                    </Link>
+                  ))}
+                </div>
+              )}
+            </div>
+          )}
         </nav>
 
         {/* Controls */}

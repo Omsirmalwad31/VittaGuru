@@ -149,3 +149,39 @@
     grid-template-columns: 1fr;
   }
 }
+
+@media (max-width: 720px) {
+  .threat-page .container {
+    padding-inline: 16px;
+  }
+  .threat-hero.page-section,
+  .threat-panel.page-section {
+    padding: 20px 0;
+  }
+  .threat-hero .hero-panel,
+  .threat-panel .threat-input,
+  .threat-panel .threat-result {
+    grid-template-columns: 1fr;
+    padding: 24px 20px;
+  }
+  .hero-panel > svg {
+    display: none;
+  }
+  .threat-hero h1 {
+    font-size: 1.65rem;
+  }
+  .threat-actions .btn-lg,
+  .threat-actions .btn-sm {
+    width: 100%;
+  }
+  .trust-score-gauge {
+    width: 150px;
+    height: 150px;
+  }
+  .example-chips {
+    align-items: stretch;
+  }
+  .example-chip {
+    justify-content: center;
+  }
+}

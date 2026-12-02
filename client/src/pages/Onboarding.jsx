@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowRight, ArrowLeft, Sparkles, Loader2 } from 'lucide-react';
+import { ArrowRight, ArrowLeft, Sparkles } from 'lucide-react';
 import { useUserStore } from '../store/store';
 import { PERSONA_LIST } from '../lib/personas';
 import PageGuide from '../components/PageGuide';
@@ -15,7 +15,6 @@ export default function Onboarding() {
   const navigate = useNavigate();
   const { setFinancialMirror, setOnboardingAnswer, onboardingAnswers, setName, setPersona, name, persona } = useUserStore();
   const [step, setStep] = useState(0); // 0 = name, 1-5 = questions, 6 = generating, 7 = mirror
-  const [isGenerating, setIsGenerating] = useState(false);
   const [userName, setUserName] = useState(name || '');
   const [mirrorData, setMirrorData] = useState(null);
 
@@ -93,20 +92,17 @@ export default function Onboarding() {
 
   const generateMirror = async (answers = onboardingAnswers) => {
     setStep(7);
-    setIsGenerating(true);
-
     try {
       const result = await api.generateMirror(answers, userName, persona);
       setMirrorData(result);
       setFinancialMirror(result);
-    } catch (err) {
+    } catch {
       // Fallback: generate a demo mirror
       const demoMirror = generateDemoMirror(userName, answers);
       setMirrorData(demoMirror);
       setFinancialMirror(demoMirror);
     }
 
-    setIsGenerating(false);
     setStep(8);
   };
 

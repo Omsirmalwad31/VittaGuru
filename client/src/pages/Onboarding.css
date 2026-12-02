@@ -118,13 +118,13 @@
 
 .option-card:hover {
   border-color: var(--accent-emerald);
-  background: rgba(16, 185, 129, 0.05);
+  background: #f4f8f4;
 }
 
 .option-card.selected {
   border-color: var(--accent-emerald);
-  background: rgba(16, 185, 129, 0.1);
-  box-shadow: 0 0 20px rgba(16, 185, 129, 0.15);
+  background: #edf5ef;
+  box-shadow: var(--shadow-sm);
 }
 
 .option-letter {

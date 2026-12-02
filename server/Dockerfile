@@ -1,12 +1,12 @@
-FROM node:18-alpine
+FROM node:20-alpine
 
 WORKDIR /app
 
 # Install production dependencies only
-COPY server/package.json server/package-lock.json ./
+COPY package.json package-lock.json ./
 RUN npm ci --only=production || npm install --production
 
-COPY server/ ./
+COPY . .
 
 EXPOSE 3000
 

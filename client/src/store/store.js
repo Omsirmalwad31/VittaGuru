@@ -183,3 +183,43 @@ export const useThreatStore = create((set) => ({
   setAnalyzing: (isAnalyzing) => set({ isAnalyzing }),
   clearResult: () => set({ result: null, input: '' }),
 }));
+
+export const useMoneyToolsStore = create(
+  persist(
+    (set) => ({
+      savingsGoal: null,
+      setSavingsGoal: (goal) => set({ savingsGoal: goal }),
+      clearSavingsGoal: () => set({ savingsGoal: null }),
+    }),
+    {
+      name: 'vittguru-money-tools',
+      partialize: (state) => ({ savingsGoal: state.savingsGoal }),
+    },
+  ),
+);
+
+export const useExpenseStore = create(
+  persist(
+    (set, get) => ({
+      transactions: [],
+      addTransaction: (transaction) => set((state) => ({
+        transactions: [...state.transactions, {
+          id: Date.now() + Math.random(),
+          createdAt: new Date().toISOString(),
+          ...transaction,
+        }],
+      })),
+      deleteTransaction: (id) => set((state) => ({
+        transactions: state.transactions.filter((transaction) => transaction.id !== id),
+      })),
+      clearTransactions: () => set({ transactions: [] }),
+      getTransactionsForMonth: (monthKey) => get().transactions.filter(
+        (transaction) => transaction.date?.startsWith(monthKey),
+      ),
+    }),
+    {
+      name: 'vittguru-expenses',
+      partialize: (state) => ({ transactions: state.transactions }),
+    },
+  ),
+);

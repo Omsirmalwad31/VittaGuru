@@ -5,7 +5,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import {
   Send, Mic, Loader2, Sparkles, Brain, BookOpen,
   Shield, TrendingUp, Bell, UserCircle, Bot, User,
-  AlertTriangle, ArrowRight, MessageCircle,
+  ArrowRight, MessageCircle,
 } from 'lucide-react';
 import { useChatStore, useUserStore, useThemeStore } from '../store/store';
 import PageGuide from '../components/PageGuide';
@@ -21,15 +21,6 @@ const agentIcons = {
   'Decision Advisor': TrendingUp,
   'Nudge Agent': Bell,
   'Context Profiler': UserCircle,
-};
-
-const agentColors = {
-  Coordinator: '#8b5cf6',
-  'Financial Educator': '#3b82f6',
-  'Threat Detector': '#ef4444',
-  'Decision Advisor': '#10b981',
-  'Nudge Agent': '#ec4899',
-  'Context Profiler': '#f59e0b',
 };
 
 export default function Chat() {
@@ -95,7 +86,7 @@ export default function Chat() {
         speak(replyText, { language: i18n.language });
       }
       announce(`${response.agent || 'Coordinator'} replied`, 'polite');
-    } catch (err) {
+    } catch {
       addMessage({
         sender: 'agent',
         text: t('chat.error_friendly'),
@@ -158,7 +149,7 @@ export default function Chat() {
     if (!text) return '';
     return text
       .split('\n')
-      .map((line, i) => {
+      .map((line) => {
         // Bold
         let html = line.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
         // Italic
@@ -170,7 +161,7 @@ export default function Chat() {
         else if (html.startsWith('• ') || html.startsWith('- ')) html = `<div style="padding-left:16px;margin:2px 0">• ${html.slice(2)}</div>`;
         else if (html.startsWith('  • ') || html.startsWith('  - ')) html = `<div style="padding-left:28px;margin:2px 0">◦ ${html.slice(4)}</div>`;
         // Numbered items
-        else if (/^\d+[\.\)]\s/.test(html)) html = `<div style="padding-left:16px;margin:3px 0">${html}</div>`;
+        else if (/^\d+(?:\.|\))\s/.test(html)) html = `<div style="padding-left:16px;margin:3px 0">${html}</div>`;
         // Horizontal rule
         else if (html === '---') html = '<hr style="border:none;border-top:1px solid rgba(255,255,255,0.08);margin:12px 0" />';
         // Table rows
@@ -300,7 +291,7 @@ export default function Chat() {
             </div>
 
             {/* Input Bar */}
-            <TrustNote messageKey="trust.chat_note" />
+            <TrustNote messageKey="trust.chat_note" dismissible />
             <div className="chat-input-bar">
               <input
                 ref={inputRef}

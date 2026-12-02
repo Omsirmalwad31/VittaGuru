@@ -10,6 +10,9 @@
     "chat": "Chat",
     "threat": "Threat Detector",
     "learn": "Learn",
+    "tools": "Money Tools",
+    "schemes": "Govt Schemes",
+    "expenses": "Expense Tracker",
     "profile": "Profile",
     "accessibility": "Accessibility",
     "language": "Language",
@@ -17,7 +20,9 @@
     "dashboard_short": "Hub",
     "chat_short": "Ask",
     "threat_short": "Scan",
-    "learn_short": "Learn",
+    "tools_short": "Tools",
+    "schemes_short": "Schemes",
+    "expenses_short": "Expenses",
     "mobile_label": "Main menu"
   },
   "landing": {
@@ -367,6 +372,7 @@
       "chat": { "title": "Ask Guru", "desc": "Type or speak your question" },
       "scan": { "title": "Check Scam", "desc": "Paste a suspicious message" },
       "learn": { "title": "Learn", "desc": "Short lessons, your pace" }
+      ,"tools": { "title": "Money Tools", "desc": "Budget, EMI and savings calculators" }
     },
     "guides": {
       "chat": { "title": "Ask in simple words", "desc": "Type or tap the mic to speak. We explain money without hard words." },
@@ -374,6 +380,7 @@
       "learn": { "title": "Pick one lesson", "desc": "Each lesson is 5–7 minutes. Tap Start, then ask the AI Educator if you have questions." },
       "dashboard": { "title": "Your home base", "desc": "Tap the big buttons below for quick help matched to who you are." },
       "onboarding": { "title": "Just 5 easy questions", "desc": "No maths. No bank login. Pick the answer that feels most like you." }
+      ,"tools": { "title": "Plan your money", "desc": "Create a budget, estimate a loan EMI, or set a monthly savings goal." }
     },
     "voice_hint": "Tap mic to speak",
     "speak_instead": "Speak instead of typing"

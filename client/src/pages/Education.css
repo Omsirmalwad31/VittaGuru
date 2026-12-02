@@ -145,4 +145,27 @@
   .modules-grid {
     grid-template-columns: 1fr;
   }
+  .education-page {
+    padding: 24px 0;
+  }
+  .education-page .container {
+    padding-inline: 16px;
+  }
+  .education-header {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 24px 20px;
+  }
+  .education-header h1 {
+    font-size: 1.8rem;
+  }
+  .education-header > svg {
+    display: none;
+  }
+  .education-grid {
+    padding: 24px 0;
+  }
+  .module-card {
+    padding: 20px;
+  }
 }

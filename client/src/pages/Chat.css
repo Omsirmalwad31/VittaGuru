@@ -25,10 +25,10 @@
   align-items: center;
   gap: 6px;
   padding: 4px 12px;
-  background: rgba(139, 92, 246, 0.12);
-  border: 1px solid rgba(139, 92, 246, 0.25);
+  background: #f1f4ef;
+  border: 1px solid var(--border-default);
   border-radius: var(--radius-full);
-  color: #a78bfa;
+  color: var(--accent-emerald);
   font-size: 0.75rem;
   font-weight: 600;
   margin-bottom: var(--space-sm);
@@ -142,10 +142,10 @@
 
 .message-bubble.user {
   background: var(--accent-gradient);
-  color: var(--bg-primary);
+  color: #ffffff;
   font-weight: 500;
   border-bottom-right-radius: var(--radius-sm);
-  box-shadow: 0 8px 24px rgba(16, 185, 129, 0.2);
+  box-shadow: var(--shadow-sm);
 }
 
 .message-bubble strong {
@@ -266,6 +266,15 @@
 }
 
 @media (max-width: 768px) {
+  .chat-page {
+    padding: 16px 0 88px;
+  }
+  .chat-page .container {
+    padding-inline: 16px;
+  }
+  .chat-hero-card {
+    padding: 20px 16px;
+  }
   .chat-hero-card {
     grid-template-columns: 1fr;
     text-align: center;
@@ -281,7 +290,8 @@
 
   .messages-panel {
     min-height: 480px;
-    max-height: calc(100vh - 320px);
+    max-height: none;
+    padding: 16px;
   }
 
   .message-content {
@@ -295,5 +305,14 @@
   .send-btn {
     min-width: auto;
     padding: 12px;
+  }
+  .trust-note {
+    padding: 12px 14px;
+  }
+  .chat-input-bar {
+    align-items: stretch;
+  }
+  .chat-input {
+    min-width: 0;
   }
 }

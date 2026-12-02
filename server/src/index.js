@@ -27,7 +27,17 @@ app.use((req, res, next) => {
 });
 
 app.use(cors({
-  origin: [config.clientUrl, 'http://localhost:5173', 'http://127.0.0.1:5173'],
+  origin(origin, callback) {
+    if (!origin) return callback(null, true);
+    const allowedOrigins = new Set([
+      config.clientUrl,
+      'http://localhost:5173',
+      'http://127.0.0.1:5173',
+      'http://localhost:8080',
+      'http://127.0.0.1:8080',
+    ]);
+    return callback(null, allowedOrigins.has(origin) ? true : new Error('Origin is not allowed by CORS'));
+  },
   credentials: true,
 }));
 app.use(express.json({ limit: '1mb' }));

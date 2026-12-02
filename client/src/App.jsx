@@ -11,6 +11,9 @@ import Dashboard from './pages/Dashboard';
 import Chat from './pages/Chat';
 import ThreatDetector from './pages/ThreatDetector';
 import Education from './pages/Education';
+import MoneyTools from './pages/MoneyTools';
+import SchemeFinder from './pages/SchemeFinder';
+import ExpenseTracker from './pages/ExpenseTracker';
 
 function App() {
   return (
@@ -43,6 +46,9 @@ function App() {
             <Route path="/chat" element={<Chat />} />
             <Route path="/threat" element={<ThreatDetector />} />
             <Route path="/learn" element={<Education />} />
+            <Route path="/tools" element={<MoneyTools />} />
+            <Route path="/schemes" element={<SchemeFinder />} />
+            <Route path="/expenses" element={<ExpenseTracker />} />
           </Routes>
         </PageWrapper>
       </main>

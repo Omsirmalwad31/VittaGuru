@@ -2,7 +2,7 @@ import { useLocation } from 'react-router-dom';
 import Sidebar from './Sidebar';
 import './PageWrapper.css';
 
-const SIDEBAR_ROUTES = ['/dashboard', '/chat', '/threat', '/learn'];
+const SIDEBAR_ROUTES = ['/dashboard', '/chat', '/threat', '/learn', '/tools', '/schemes', '/expenses'];
 
 export default function PageWrapper({ children }) {
   const { pathname } = useLocation();
