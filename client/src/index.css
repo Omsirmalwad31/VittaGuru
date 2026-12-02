@@ -8,27 +8,27 @@
 
 /* ---- CSS Variables / Design Tokens ---- */
 :root {
-  /* Warm, editorial finance palette */
-  --bg-primary: #f7f8f5;
+  /* Modern editorial finance palette */
+  --bg-primary: #f4f7f2;
   --bg-secondary: #ffffff;
-  --bg-tertiary: #edf1ec;
+  --bg-tertiary: #e9eee7;
   --bg-card: #ffffff;
-  --bg-card-hover: #f2f5f1;
+  --bg-card-hover: #f8faf7;
   --bg-glass: #ffffff;
-  --bg-glass-hover: #f4f7f3;
+  --bg-glass-hover: #eef3ec;
 
   /* Text */
-  --text-primary: #17231d;
-  --text-secondary: #5d6962;
-  --text-tertiary: #7c8780;
-  --text-muted: #98a199;
+  --text-primary: #16231c;
+  --text-secondary: #536159;
+  --text-tertiary: #758078;
+  --text-muted: #98a298;
 
   /* Accent - Emerald/Teal Growth Gradient */
-  --accent-emerald: #247b58;
-  --accent-teal: #2f806d;
-  --accent-cyan: #557b79;
-  --accent-gradient: linear-gradient(135deg, #247b58, #2f806d);
-  --accent-gradient-vibrant: linear-gradient(135deg, #247b58, #557b79);
+  --accent-emerald: #176b48;
+  --accent-teal: #287663;
+  --accent-cyan: #587c76;
+  --accent-gradient: #176b48;
+  --accent-gradient-vibrant: #176b48;
 
   /* Trust / Premium Gold */
   --gold: #b7791f;
@@ -129,8 +129,8 @@ body::before {
   inset: 0;
   z-index: -2;
   background:
-    linear-gradient(180deg, rgba(247, 248, 245, 0.96), rgba(241, 244, 239, 0.98)),
-    repeating-linear-gradient(90deg, transparent 0, transparent 79px, rgba(36, 123, 88, 0.018) 80px);
+    radial-gradient(circle at 92% 8%, rgba(223, 185, 112, 0.10), transparent 22rem),
+    linear-gradient(180deg, #fbfcfa 0%, #f3f6f1 100%);
   pointer-events: none;
 }
 
@@ -205,17 +205,16 @@ a:hover {
 /* ---- Glass Card ---- */
 .glass-card {
   background: #ffffff;
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-sm);
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid rgba(24, 62, 42, 0.09);
+  border-radius: 18px;
+  box-shadow: 0 8px 28px rgba(28, 55, 41, 0.055);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
 }
 
 .glass-card:hover {
-  background: #ffffff;
-  border-color: var(--border-accent);
-  box-shadow: var(--shadow-md);
-  transform: translateY(-2px);
+  border-color: rgba(23, 107, 72, 0.22);
+  box-shadow: 0 14px 34px rgba(28, 55, 41, 0.08);
+  transform: translateY(-3px);
 }
 
 .glass-card-accent {
@@ -234,7 +233,7 @@ a:hover {
   gap: var(--space-sm);
   padding: 12px 24px;
   border: none;
-  border-radius: var(--radius-md);
+  border-radius: 11px;
   font-family: var(--font-body);
   font-size: 0.95rem;
   font-weight: 600;
@@ -268,7 +267,7 @@ a:hover {
 .btn-primary {
   background: var(--accent-gradient);
   color: #ffffff;
-  box-shadow: var(--shadow-sm);
+  box-shadow: 0 8px 18px rgba(23, 107, 72, 0.16);
 }
 
 .btn-primary:hover {
@@ -516,7 +515,7 @@ a:hover {
 /* ---- Container ---- */
 .container {
   width: 100%;
-  max-width: 1200px;
+  max-width: 1180px;
   margin: 0 auto;
   padding: 0 var(--space-lg);
 }

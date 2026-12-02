@@ -4,7 +4,7 @@
 }
 
 .chat-page .container {
-  max-width: 960px;
+  max-width: 1120px;
 }
 
 /* Hero header */
@@ -17,7 +17,10 @@
   grid-template-columns: 1fr auto;
   gap: var(--space-lg);
   align-items: center;
-  padding: var(--space-xl);
+  padding: 22px 24px;
+  border: 1px solid rgba(23, 107, 72, 0.10);
+  border-radius: 20px;
+  background: #ffffff;
 }
 
 .chat-hero-badge {
@@ -68,9 +71,10 @@
 .messages-panel {
   display: flex;
   flex-direction: column;
-  min-height: 560px;
-  max-height: calc(100vh - 280px);
-  padding: var(--space-lg);
+  min-height: 520px;
+  max-height: calc(100vh - 260px);
+  padding: 20px;
+  border-radius: 22px;
 }
 
 .messages-panel .trust-note {
@@ -134,8 +138,8 @@
 }
 
 .message-bubble.agent {
-  background: var(--bg-card);
-  border: 1px solid var(--border-subtle);
+  background: #f7f9f6;
+  border: 1px solid rgba(23, 107, 72, 0.08);
   color: var(--text-primary);
   border-bottom-left-radius: var(--radius-sm);
 }
@@ -169,8 +173,8 @@
   align-items: center;
   gap: 6px;
   padding: 8px 14px;
-  background: rgba(139, 92, 246, 0.08);
-  border: 1px solid rgba(139, 92, 246, 0.2);
+  background: #ffffff;
+  border: 1px solid var(--border-default);
   border-radius: var(--radius-full);
   color: var(--text-secondary);
   font-size: 0.82rem;
@@ -180,8 +184,8 @@
 }
 
 .suggestion-chip:hover:not(:disabled) {
-  background: rgba(139, 92, 246, 0.15);
-  border-color: rgba(139, 92, 246, 0.4);
+  background: #edf5ef;
+  border-color: var(--border-accent);
   color: var(--text-primary);
   transform: translateY(-1px);
 }
@@ -231,7 +235,10 @@
   display: flex;
   gap: var(--space-sm);
   align-items: center;
-  padding-top: var(--space-md);
+  padding: 12px;
+  border: 1px solid var(--border-default);
+  border-radius: 16px;
+  background: #ffffff;
   border-top: 1px solid var(--border-subtle);
   flex-wrap: wrap;
 }

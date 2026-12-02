@@ -11,6 +11,7 @@
   grid-template-columns: 1fr auto;
   gap: var(--space-lg);
   padding: var(--space-2xl);
+  border-radius: 22px;
   align-items: center;
 }
 
